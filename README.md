@@ -3,10 +3,10 @@
 A secure, role-based REST API for **PizzaHub — Pizza Ordering & Delivery Platform**, built with **Express.js**, **TypeScript**, **MongoDB**, **Better Auth**, **JWT**, **Stripe Checkout Webhooks**, and **ImgBB**.
 
 ## Links
-- **Live Website:** `https://your-pizzahub-client.vercel.app` *(update after deployment)*
-- **Live API:** `https://your-pizzahub-server.vercel.app` *(update after deployment)*
-- **Client Repository:** `https://github.com/<your-username>/pizzahub-client`
-- **Server Repository:** `https://github.com/<your-username>/pizzahub-server`
+- **Live Website:** `https://pizzahub-client-dusky.vercel.app/` *(update after deployment)*
+- **Live API:** `https://api.pizzahub.atiqulhb.com` *(update after deployment)*
+- **Client Repository:** `https://github.com/atiqulhb/pizzahub-client`
+- **Server Repository:** `https://github.com/atiqulhb/pizzahub-server`
 
 ## Core Features
 - **Authentication & Authorization:** Better Auth with MongoDB adapter (email/password + Google OAuth), blocking public creation of `admin` accounts via `databaseHooks`.
@@ -80,7 +80,7 @@ npm start
 
 ## Stripe Webhook Local Testing
 ```bash
-stripe listen --forward-to localhost:5000/api/payments/webhook
+stripe listen --forward-to https://api.pizzahub.atiqulhb.com/api/payments/webhook
 ```
 Copy the signing secret (`whsec_...`) into `STRIPE_WEBHOOK_SECRET`.
 
