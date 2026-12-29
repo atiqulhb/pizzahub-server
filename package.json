@@ -20,7 +20,7 @@
     "express-rate-limit": "^7.5.0",
     "helmet": "^8.1.0",
     "jsonwebtoken": "^9.0.2",
-    "mongodb": "^6.16.0",
+    "mongodb": "^8.0.0",
     "multer": "^2.0.1",
     "nodemailer": "^7.0.3",
     "stripe": "^18.1.1",
