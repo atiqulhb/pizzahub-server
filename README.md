@@ -3,8 +3,8 @@
 A secure, role-based REST API for **PizzaHub — Pizza Ordering & Delivery Platform**, built with **Express.js**, **TypeScript**, **MongoDB**, **Better Auth**, **JWT**, **Stripe Checkout Webhooks**, and **ImgBB**.
 
 ## Links
-- **Live Website:** `https://pizzahub-client-dusky.vercel.app/` *(update after deployment)*
-- **Live API:** `https://api.pizzahub.atiqulhb.com` *(update after deployment)*
+- **Live Website:** `https://pizzahub-client-dusky.vercel.app`
+- **Live API:** `https://api.pizzahub.atiqulhb.com`
 - **Client Repository:** `https://github.com/atiqulhb/pizzahub-client`
 - **Server Repository:** `https://github.com/atiqulhb/pizzahub-server`
 
